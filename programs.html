@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GYMY exercises: training programs</title>
+<meta name="description" content="38 training programs written out in full: days, exercises, sets, repetitions, rests and swaps, with exercise names in EN, FR and AR.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css?v=af487962">
+<link rel="stylesheet" href="site.css?v=gymy-i18n-1">
+</head>
+<body class="programs">
+<nav class="top" aria-label="Site"><div class="wrap">
+  <a class="brand" href="index.html">GYMY exercises</a>
+  <span class="links">
+    <a id="nav-catalogue" href="index.html">Catalogue</a>
+    <a id="nav-programs" href="programs.html" aria-current="page">Programs</a>
+    <a id="nav-licensing" href="more.html">Licensing</a>
+  </span>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+    <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+  </div>
+  <a class="app" href="https://gymbells.gellyfish.dev">GymBells</a>
+</div></nav>
+<div id="list-view">
+<header>
+  <h1 id="hero-title">38 training programs, written out in full.</h1>
+  <p id="hero-sub">Every day, exercise, set and rest, with a picture of each exercise and the swaps you can make. Exercise names adapt to <strong>EN</strong>, <strong>FR</strong> and <strong>AR</strong>.</p>
+</header>
+<form id="filters" role="search" onsubmit="return false">
+  <input id="q" type="search" placeholder="Search programs, e.g. dumbbell, 5×5" aria-label="Search" autocomplete="off">
+  <select id="level" aria-label="Level"><option value="">All levels</option></select>
+  <select id="days" aria-label="Workouts"><option value="">Any number of workouts</option></select>
+</form>
+<p id="count" class="num" aria-live="polite"></p>
+<main id="plist"></main>
+</div>
+<main id="program" hidden>
+  <header>
+    <p class="back"><a id="back-link" href="programs.html">All programs</a></p>
+    <h1 id="p-name"></h1>
+    <p id="p-text"></p>
+    <p id="p-meta" class="meta num"></p>
+  </header>
+  <div id="p-phases"></div>
+  <section class="contact">
+    <h2>Credit</h2>
+    <p>Training programs &amp; exercise illustrations by <a href="https://gymbells.gellyfish.dev">GymBells</a>, CC BY-NC 4.0.</p>
+  </section>
+</main>
+<footer>
+  <p>
+    <span class="num">Release 0.5.0 · EN / FR / AR</span>
+    <a id="foot-catalogue" href="index.html">Catalogue</a>
+    <a id="foot-licensing" href="more.html">Licensing</a>
+    <a href="LICENSE">CC BY-NC 4.0</a>
+    <a href="https://github.com/gellyfish-ai/gymbells-exercises">Upstream GitHub</a>
+  </p>
+</footer>
+<script src="programs.js?v=gymy-i18n-1"></script>
+</body>
+</html>
