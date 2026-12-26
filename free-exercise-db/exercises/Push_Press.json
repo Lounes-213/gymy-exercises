@@ -1,0 +1,26 @@
+{
+  "name": "Push Press",
+  "force": "push",
+  "level": "expert",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "quadriceps",
+    "triceps"
+  ],
+  "instructions": [
+    "Start with the bar resting across the front of the shoulders and the feet about hip-width apart.",
+    "Keep the torso upright as you bend the knees briefly for a shallow dip.",
+    "Drive upward with the legs, then press the moving bar to straight arms overhead without bending the knees a second time.",
+    "Stabilize the bar overhead before lowering it under control to the shoulders for another repetition."
+  ],
+  "category": "olympic weightlifting",
+  "images": [
+    "Push_Press/0.jpg",
+    "Push_Press/1.jpg"
+  ],
+  "id": "Push_Press"
+}
